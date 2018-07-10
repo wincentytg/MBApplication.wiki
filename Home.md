@@ -17,21 +17,21 @@
 # 三、详细使用说明<br>
     在使用本框架的时候，新建一个项目，依赖自己需要的模块。如果想使用别的项目的某一个模块，可以根据本地私有化部署来实现，具体的看连接
 [本地私有化部署](https://mp.weixin.qq.com/s?__biz=MzA3NzMxODEyMQ==&mid=2666454231&idx=1&sn=36afbf827cc3a5d94ccef545ef3f5235&chksm=8449ae51b33e274780f8f16fe4ea43acc5d6fdae0e67429af5bc350ac61c158e450257bbc6e8#rd)<br>
-1、先看config.gradle
- isOkhttp = false //来配置网络请求框架 选择性编译
-    moduleTestIsModule = false //配置组件是单独运行还是 编译到朱项目里去
- if (rootProject.ext.isOkhttp) {
-        compile project(':p_okhttp')
-    } else {
-        compile project(':p_volley')
-    }
-if(moduleTestIsModule){
-    apply plugin: 'com.android.application'
-}else{
-    apply plugin: 'com.android.library'
-}
-`/*全局配置信息及第三方依赖统一管理*/
-ext{
+1、先看config.gradle<br>
+ isOkhttp = false //来配置网络请求框架 选择性编译<br>
+    moduleTestIsModule = false //配置组件是单独运行还是 编译到朱项目里去<br>
+ if (rootProject.ext.isOkhttp) {<br>
+        compile project(':p_okhttp')<br>
+    } else {<br>
+        compile project(':p_volley')<br>
+    }<br>
+if(moduleTestIsModule){<br>
+    apply plugin: 'com.android.application'<br>
+}else{<br>
+    apply plugin: 'com.android.library'<br>
+}<br>
+/*全局配置信息及第三方依赖统一管理*/<br>
+`ext{
    isOkhttp = false //来配置网络请求框架 选择性编译
     moduleTestIsModule = false //配置组件是单独运行还是 编译到朱项目里去
     project.ext {
