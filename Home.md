@@ -14,5 +14,6 @@
 6、p_retrofit_rx是对retrofit网络请求和rxjava异步处理的封装。<br>
 7、p_volley是对volley网络请求框架的封装<br>
 8、p_moduletest是一个业务模块的组件化的示例，可以单独开发运行，也可以动态配置变异成lib到打包到项目里。<br>
-# 三、详细使用说明
-
+# 三、详细使用说明<br>
+    在使用本框架的时候，新建一个项目，依赖自己需要的模块。如果想使用别的项目的某一个模块，可以根据本地私有化部署来实现，具体的看连接
+[本地私有化部署](https://mp.weixin.qq.com/s?__biz=MzA3NzMxODEyMQ==&mid=2666454231&idx=1&sn=36afbf827cc3a5d94ccef545ef3f5235&chksm=8449ae51b33e274780f8f16fe4ea43acc5d6fdae0e67429af5bc350ac61c158e450257bbc6e8#rd)<br>
