@@ -53,7 +53,21 @@ if(moduleTestIsModule){<br>
             "espresso_core"                  : 'com.android.support.test.espresso:espresso-core:3.0.2',
             。。。。。。。。
     ]
-}`
+}`<br>
+这样每一个lib或者module 的build.gradle文件里可以统一这样写，保证版本一致。
+`android {
+    compileSdkVersion parent.ext.compileSdkVersion
+    buildToolsVersion parent.ext.buildToolsVersion
+
+
+    defaultConfig {
+        minSdkVersion parent.ext.minSdkVersion
+        versionCode parent.ext.versionCode
+        versionName parent.ext.versionName
+        testInstrumentationRunner "android.support.test.runner.AndroidJUnitRunner"
+        flavorDimensions "versionCode"
+    }
+`
 2、
 
 
