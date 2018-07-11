@@ -54,13 +54,11 @@ if(moduleTestIsModule){<br>
             。。。。。。。。
     ]
 }`
-<br>
-这样每一个lib或者module 的build.gradle文件里可以统一这样写，保证版本一致。<br>
+
+这样每一个lib或者module 的build.gradle文件里可以统一这样写，保证版本一致。
 `android {
     compileSdkVersion parent.ext.compileSdkVersion
     buildToolsVersion parent.ext.buildToolsVersion
-
-
     defaultConfig {
         minSdkVersion parent.ext.minSdkVersion
         versionCode parent.ext.versionCode
@@ -68,9 +66,9 @@ if(moduleTestIsModule){<br>
         testInstrumentationRunner "android.support.test.runner.AndroidJUnitRunner"
         flavorDimensions "versionCode"
     }
-.....
-}
-`
+//后边看代码里的
+}`
+<br>
 2、
 
 
